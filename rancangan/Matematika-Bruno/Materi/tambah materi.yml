@@ -1,0 +1,26 @@
+info:
+  name: tambah materi
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://localhost:8000/materi/
+  body:
+    type: json
+    data: |-
+      {
+        "id_admin": 7,
+        "id_siswa": 1,
+        "judul": "Aljabar Linear",
+        "isi_materi": "Pengenalan matriks, determinan, dan vektor dasar.",
+        "video_url": "https://youtube.com"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -1,0 +1,22 @@
+info:
+  name: lihat 1 kelas
+  type: http
+  seq: 3
+
+http:
+  method: PUT
+  url: http://localhost:8000/kelas/1/
+  body:
+    type: json
+    data: |-
+      {
+        "nama_kelas": "XII IPA 1"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

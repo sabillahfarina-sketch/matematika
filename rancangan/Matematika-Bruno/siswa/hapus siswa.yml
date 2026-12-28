@@ -1,0 +1,25 @@
+info:
+  name: hapus siswa
+  type: http
+  seq: 5
+
+http:
+  method: DELETE
+  url: http://localhost:8000/siswa/3/
+  body:
+    type: json
+    data: |-
+      {
+        "id_kelas": 2,
+        "nama": "Andi Pratama Putra",
+        "username": "andi01",
+        "password": "password123"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

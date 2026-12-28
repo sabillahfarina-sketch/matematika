@@ -1,0 +1,28 @@
+info:
+  name: tambah soal
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: http://localhost:8000/soal/
+  body:
+    type: json
+    data: |-
+      {
+        "id_materi": 3,
+        "pertanyaan": "Berapakah hasil dari 5x + 3 = 18?",
+        "pilihan_a": "x = 1",
+        "pilihan_b": "x = 2",
+        "pilihan_c": "x = 3",
+        "pilihan_d": "x = 4",
+        "jawaban": "C"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

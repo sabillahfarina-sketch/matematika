@@ -1,0 +1,25 @@
+info:
+  name: tamabah siswa
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: https://sabillahfarina.pythonanywhere.com/siswa/
+  body:
+    type: json
+    data: |
+      {
+        "id_kelas": 1,
+        "nama": "Andi Pratama",
+        "username": "andi01",
+        "password": "password123"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

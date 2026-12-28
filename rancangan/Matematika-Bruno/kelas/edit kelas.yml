@@ -1,0 +1,22 @@
+info:
+  name: edit kelas
+  type: http
+  seq: 4
+
+http:
+  method: PUT
+  url: http://localhost:8000/kelas/3/
+  body:
+    type: json
+    data: |-
+      {
+        "nama_kelas": "XII seni 1"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -1,0 +1,25 @@
+info:
+  name: edit siswa
+  type: http
+  seq: 7
+
+http:
+  method: PUT
+  url: http://127.0.0.1:8000/siswa-api/siswa/5/
+  body:
+    type: json
+    data: |-
+      {
+        "nama": "rina",
+        "kelas": "123",
+        "username": "siti",
+        "password": "12345"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

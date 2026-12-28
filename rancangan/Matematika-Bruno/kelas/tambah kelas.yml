@@ -1,0 +1,22 @@
+info:
+  name: "tambah kelas "
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: https://sabillahfarina.pythonanywhere.com/kelas/
+  body:
+    type: json
+    data: |-
+      {
+        "nama_kelas": "XII ips 1"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

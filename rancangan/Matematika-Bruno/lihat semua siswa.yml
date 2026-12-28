@@ -1,0 +1,25 @@
+info:
+  name: lihat semua siswa
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: http://127.0.0.1:8000/api-token-auth/
+  body:
+    type: json
+    data: |-
+      {
+        "nama": "Siti",
+        "kelas": "12A",
+        "username": "siti",
+        "password": "12345"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -1,0 +1,25 @@
+info:
+  name: hapus kuis
+  type: http
+  seq: 5
+
+http:
+  method: DELETE
+  url: http://localhost:8000/kuis/1/
+  body:
+    type: json
+    data: |-
+      {
+        "id_soal": 1,
+        "judul_kuis": "Kuis kalkulus",
+        "tanggal": "2026-12-11",
+        "waktu": 30
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

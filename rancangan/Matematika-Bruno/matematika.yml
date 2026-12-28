@@ -1,0 +1,26 @@
+info:
+  name: matematika
+  type: http
+  seq: 2
+
+http:
+  method: GET
+  url: http://127.0.0.1:8000/siswa-api/siswa/
+  body:
+    type: json
+    data: |2-
+       {
+          "id_siswa": 1,
+          "nama": "chika",
+          "kelas": "Pasarwajo",
+          "username": "Chika",
+          "password": "123"
+        }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

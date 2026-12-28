@@ -1,0 +1,23 @@
+info:
+  name: "edit tugas "
+  type: http
+  seq: 4
+
+http:
+  method: PUT
+  url: http://localhost:8000/tugas/
+  body:
+    type: json
+    data: |-
+      {
+        "judul_tugas": "Latihan Soal kalkulus",
+        "deadline": "2026-12-20"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

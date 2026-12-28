@@ -1,0 +1,7 @@
+info:
+  name: Diskusi
+  type: folder
+  seq: 21
+
+request:
+  auth: inherit

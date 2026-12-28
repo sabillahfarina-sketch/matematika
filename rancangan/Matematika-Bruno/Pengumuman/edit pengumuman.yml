@@ -1,0 +1,23 @@
+info:
+  name: "edit pengumuman "
+  type: http
+  seq: 4
+
+http:
+  method: DELETE
+  url: http://localhost:8000/pengumuman/
+  body:
+    type: json
+    data: |-
+      {
+        "judul": "Jadwal Libur Semester",
+        "tanggal": "2026-12-11"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

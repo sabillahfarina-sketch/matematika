@@ -1,0 +1,25 @@
+info:
+  name: edit siswa
+  type: http
+  seq: 4
+
+http:
+  method: PUT
+  url: http://localhost:8000/siswa/2/
+  body:
+    type: json
+    data: |-
+      {
+        "id_kelas": 2,
+        "nama": "Andi Pratama Putra",
+        "username": "andi01",
+        "password": "password123"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

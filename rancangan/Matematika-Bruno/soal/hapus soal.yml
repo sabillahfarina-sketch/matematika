@@ -1,0 +1,28 @@
+info:
+  name: hapus soal
+  type: http
+  seq: 5
+
+http:
+  method: DELETE
+  url: http://localhost:8000/soal/2/
+  body:
+    type: json
+    data: |-
+      {
+        "id_materi": 1,
+        "pertanyaan": "Berapakah hasil dari 2x + 4 = 10?",
+        "pilihan_a": "2",
+        "pilihan_b": "3",
+        "pilihan_c": "4",
+        "pilihan_d": "5",
+        "jawaban": "B"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

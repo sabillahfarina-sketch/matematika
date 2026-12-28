@@ -1,0 +1,24 @@
+info:
+  name: tambah admin
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: https://sabillahfarina.pythonanywhere.com/admin-user/
+  body:
+    type: json
+    data: |-
+      {
+        "nama": "Admin Bruno",
+        "username": "adminbruno",
+        "password": "123"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

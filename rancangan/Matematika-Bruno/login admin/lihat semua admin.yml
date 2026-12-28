@@ -1,0 +1,24 @@
+info:
+  name: lihat semua admin
+  type: http
+  seq: 2
+
+http:
+  method: GET
+  url: https://sabillahfarina.pythonanywhere.com/admin-user/
+  body:
+    type: json
+    data: |-
+      {
+        "nama": "Pak Budi Santoso",
+        "username": "budi_admin",
+        "password": "password123"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
