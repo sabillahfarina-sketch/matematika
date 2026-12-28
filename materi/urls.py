@@ -12,11 +12,13 @@ urlpatterns = [
     path('pengguna/', views.PenggunaList.as_view(), name='pengguna-list'),
     path('pengguna/<int:id_pengguna>/', views.PenggunaDetail.as_view(), name='pengguna-detail'),
 
-    # Siswa & Admin
+    # Siswa, Admin & Guru
     path('siswa/', views.SiswaList.as_view(), name='siswa-list'),
     path('siswa/<int:id_siswa>/', views.SiswaDetail.as_view(), name='siswa-detail'),
     path('admin-user/', views.AdminList.as_view(), name='admin-list'),
     path('admin-user/<int:id_admin>/', views.AdminDetail.as_view(), name='admin-detail'),
+    path('guru/', views.GuruList.as_view(), name='guru-list'),
+    path('guru/<int:id_guru>/', views.GuruDetail.as_view(), name='guru-detail'),
 
     # Materi
     path('materi/', views.MateriList.as_view(), name='materi-list'),
@@ -62,3 +64,4 @@ urlpatterns = [
     path('diskusi/', views.DiskusiList.as_view(), name='diskusi-list'),
     path('diskusi/<int:id_diskusi>/', views.DiskusiDetail.as_view(), name='diskusi-detail'),
 ]
+

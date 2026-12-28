@@ -1,6 +1,7 @@
 from rest_framework import generics
 from .models import (
     Admin,
+    Guru,
     Kelas,
     Siswa,
     Materi,
@@ -17,6 +18,7 @@ from .models import (
 )
 from .serializers import (
     AdminSerializer,
+    GuruSerializer,
     KelasSerializer,
     SiswaSerializer,
     MateriSerializer,
@@ -43,6 +45,18 @@ class AdminDetail(generics.RetrieveUpdateDestroyAPIView):
     queryset = Admin.objects.all()
     serializer_class = AdminSerializer
     lookup_field = 'id_admin'
+
+
+# Guru
+class GuruList(generics.ListCreateAPIView):
+    queryset = Guru.objects.all()
+    serializer_class = GuruSerializer
+
+
+class GuruDetail(generics.RetrieveUpdateDestroyAPIView):
+    queryset = Guru.objects.all()
+    serializer_class = GuruSerializer
+    lookup_field = 'id_guru'
 
 
 # Kelas

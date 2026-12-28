@@ -12,6 +12,17 @@ class Admin(models.Model):
         return self.nama
 
 
+# Tabel Guru
+class Guru(models.Model):
+    id_guru = models.AutoField(primary_key=True)
+    nama = models.CharField(max_length=100)
+    username = models.CharField(max_length=50)
+    password = models.CharField(max_length=255)
+
+    def __str__(self):
+        return self.nama
+
+
 # Tabel Kelas
 class Kelas(models.Model):
     id_kelas = models.AutoField(primary_key=True)

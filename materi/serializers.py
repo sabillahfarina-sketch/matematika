@@ -2,6 +2,7 @@ from rest_framework import serializers
 
 from materi.models import (
     Admin,
+    Guru,
     Kelas,
     Siswa,
     Materi,
@@ -21,6 +22,12 @@ from materi.models import (
 class AdminSerializer(serializers.ModelSerializer):
     class Meta:
         model = Admin
+        fields = "__all__"
+
+
+class GuruSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Guru
         fields = "__all__"
 
 
